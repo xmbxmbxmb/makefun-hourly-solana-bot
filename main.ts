@@ -31,7 +31,7 @@ const MIN_NOTIONAL = 1_000_000n;
 const MAX_OPEN_POSITIONS = 10;
 const HARD_MAX_ORDERS = 16;
 const MAX_SLIPPAGE_BPS = 500;
-const REBALANCE_BAND = 300 / Number(BPS); // 3%
+const REBALANCE_BAND = 250 / Number(BPS); // 2.5%
 const MAX_TARGET_WEIGHT = 0.24;
 
 interface SymbolMetrics {
@@ -511,3 +511,4 @@ await runBars({
 // Revision gamma for makefun-hourly-solana-bot.
 // Revision delta for makefun-hourly-solana-bot. Keep everything else unchanged.
 // Revision delta for makefun-hourly-solana-bot.
+// Band tuned for makefun-hourly-solana-bot.
