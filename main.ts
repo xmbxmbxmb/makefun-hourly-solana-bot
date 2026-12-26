@@ -11,6 +11,7 @@ import {
   type OrderInput,
   type SellInput,
 } from "./vendor/makefun-bars.ts";
+import { clamp } from "./risk.ts";
 
 const UNIVERSE = [
   "FARTCOIN",
@@ -512,3 +513,6 @@ await runBars({
 // Revision delta for makefun-hourly-solana-bot. Keep everything else unchanged.
 // Revision delta for makefun-hourly-solana-bot.
 // Band tuned for makefun-hourly-solana-bot.
+
+// Risk helpers are available for exposure clamping.
+void clamp;
